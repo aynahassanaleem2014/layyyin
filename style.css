@@ -1,0 +1,160 @@
+/* ===== GLOBAL STYLES ===== */
+*{
+    margin: 3px;
+    padding: 3px;
+    background: radial-gradient(#b8d3ff,#fcf8f7);
+}
+
+body{
+    background-color: #faf8de;
+}
+
+p{
+    color: black;
+}
+
+h1{
+    font-weight: bold;
+    font-size: 40px;
+}
+
+h1, h2, h3{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+/* ===== LAYOUT ===== */
+div{
+    padding: 10px;
+    margin: 10px;
+}
+
+div.column{
+    width: 180px;
+    float: left;
+}
+
+div.column img{
+    width: 100%;
+    height: 200px;
+}
+
+/* ===== NAVIGATION ===== */
+nav{
+    text-align: center;
+    display: inline;
+    width: 100%;
+}
+
+nav ul{
+    width: 100%;
+}
+
+nav ul li{
+    display: inline-block;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    font-family: monospace;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+}
+
+nav ul li a:hover{
+    color: blueviolet;
+}
+
+.container{
+    background-color: lightyellow;
+    border: 2px double black;
+}
+
+/* ===== SECTIONS ===== */
+#about{
+    background-color: aquamarine;
+    border-radius: 10px;
+    text-align: center;
+    display: inline-block;
+}
+
+#from{
+    background-color: lightyellow;
+    border: 2px double black;
+}
+
+#city{
+    background-color: lightyellow;
+    border: 2px double black;
+}
+
+#sports{
+    background-color: lightyellow;
+    border: 2px double black;
+}
+
+/* ===== IMAGES ===== */
+img{
+    border: 3px solid black;
+}
+
+#about img{
+    height: 200px;
+    width: 200px;
+    float: none;
+}
+
+#sports img{
+    height: 400px;
+    width: 600px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    float: none;
+}
+
+#city img{
+    height: 400px;
+    width: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    float: none;
+}
+
+/* ===== BUTTON ===== */
+button{
+    position: fixed;
+    bottom: 10px;
+    right: 5%;
+    left: 95%;
+    padding: 0.5px;
+}
+
+button img{
+    position: relative;
+    max-width: 50px;
+}
+
+/* ===== THANK YOU SECTION ===== */
+#thankyou{
+    font-family: cursive;
+    text-align: center;
+    text-decoration: none;
+    text-decoration-color: blueviolet;
+}
+
+/* ===== GAME IMAGE ===== */
+#game img{
+    height: 400px;
+    width: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    float: none;
+}
